@@ -1,11 +1,73 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Portfólio</title>
+
+    <meta http-equiv="Content-Security-Policy"
+          content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline';">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 2rem;
+            line-height: 1.6;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .card {
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 1rem;
+            margin-bottom: 1rem;
+        }
+
+        footer {
+            margin-top: 2rem;
+            text-align: center;
+            color: #666;
+        }
+    </style>
 </head>
 <body>
-    <h2>teste</h2>
+    <header>
+        <h1>Meu Portfólio</h1>
+        <p>Desenvolvedora Front-End</p>
+    </header>
+
+    <main>
+        <section class="card">
+            <h2>Sobre Mim</h2>
+            <p>
+                Sou desenvolvedora apaixonada por interfaces,
+                experiência do usuário e desenvolvimento web.
+            </p>
+        </section>
+
+        <section class="card">
+            <h2>Projetos</h2>
+            <ul>
+                <li>Sistema de Atendimento ao Cliente</li>
+                <li>Aplicativo de Conscientização Climática</li>
+                <li>Plataforma de Revenda de Hardware</li>
+            </ul>
+        </section>
+
+        <section class="card">
+            <h2>Contato</h2>
+            <p>Email: contato@exemplo.com</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Todos os direitos reservados.</p>
+    </footer>
 </body>
 </html>
